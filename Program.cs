@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace pr24
+namespace AuroraStation
 {
     internal class Program
     {
@@ -9,7 +9,13 @@ namespace pr24
             Console.WriteLine("Пульт космической станции 'Аврора'");
             Console.WriteLine("Сводный отчет по подсистемам");
             Console.WriteLine();
-            Console.WriteLine("Интеграция подсистем ещё не выполнена");
+            LifeSupport.PrintInfo();
+            Console.WriteLine();
+            Navigation.PrintInfo();
+            Console.WriteLine();
+            Cargo.PrintInfo();
+            Console.WriteLine();
+            Communications.PrintInfo();
             Console.WriteLine();
             Console.WriteLine("Нажмите любую клавишу для выхода...");
             Console.ReadKey();
